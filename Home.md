@@ -646,10 +646,12 @@ Saving predicted sales value
       predict(nomad_media_data_spread_group_by_period_merged_data_model_2)
 
 Saving residuals
+
     nomad_media_data_spread_group_by_period_merged_data_lagged_variable$residuals =
       residuals(nomad_media_data_spread_group_by_period_merged_data_model_2)
 
 Visualising predictes units sales - Nomad
+
     ggplot(nomad_media_data_spread_group_by_period_merged_data_lagged_variable,
            aes(x = period, y = units_sold)) +
       geom_segment(aes(xend = period, yend = pred_units_sold), alpha = 0.2) +
